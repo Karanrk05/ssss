@@ -1,0 +1,6 @@
+{
+  "name": "The Glitters Cafe",
+  "description": "Premium website for The Glitters Cafe (थे ग्लिटर्स कैफे), Mohammed Wadi, Pune - Artisanal coffees, gourmet bites, table reservations, and digital menu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
